@@ -57,7 +57,7 @@ export default function LandingPage() {
         }}
       >
         <NavbarStyleApple
-          brandName="APOSTOLOSKI "
+          brandName=""
           navItems={[
             { name: "Services", id: "services" },
             { name: "Contact", id: "contact" }
@@ -139,7 +139,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
-          imageSrc="http://img.b2bpic.net/free-photo/female-patient-attending-virtual-consultation_482257-127453.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773688900243-b6t9aolx.jpg"
           imageAlt="business meeting consultation discussion"
           buttonText="Request Free Demo"
           ariaLabel="Contact form section"
