@@ -117,8 +117,6 @@ export default function LandingPage() {
           textBoxClassName="font-bold"
           cardTitleClassName="font-bold"
           cardClassName="font-bold"
-          buttonTextClassName="font-bold"
-          buttonClassName="font-bold"
           textBoxButtonTextClassName="font-bold"
           textBoxButtonClassName="font-bold"
         />
