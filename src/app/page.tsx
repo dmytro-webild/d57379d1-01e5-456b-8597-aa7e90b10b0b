@@ -24,7 +24,7 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleApple
-          brandName="BA"
+          brandName="APOSTOLOSKI "
           navItems={[
             { name: "Services", id: "services" },
             { name: "Contact", id: "contact" }
@@ -49,15 +49,15 @@ export default function LandingPage() {
 
       <div id="services" data-section="services">
         <FeatureCardTwentyThree
-          title="Our Services"
-          description="Everything you need for a professional online presence, handled with simplicity and care."
+          title="Services"
+          description=""
           features={[
             {
               id: "design-launch",              title: "Website Design & Launch",              tags: ["Custom Build", "Professional"],
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687239203-lqbpzqs8.jpg",              imageAlt: "web design mockup responsive layout"
             },
             {
-              id: "hosting-maintenance",              title: "Hosting & Maintenance $99/month",              tags: ["Updates", "Monitoring"],
+              id: "hosting-maintenance",              title: "Hosting & Maintenance ",              tags: ["Updates", "Monitoring"],
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687247690-3cpm78kx.jpg",              imageAlt: "web hosting server cloud technology"
             },
             {
