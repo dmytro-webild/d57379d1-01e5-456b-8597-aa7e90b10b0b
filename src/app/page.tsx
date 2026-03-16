@@ -36,7 +36,7 @@ export default function LandingPage() {
         <HeroOverlay
           title="YOUR VISION. INTO REALITY."
           description=""
-          tag="Web Design & Hosting"
+          tag=""
           buttons={[
             { text: "Get a Free Demo", href: "#contact" }
           ]}
@@ -75,7 +75,7 @@ export default function LandingPage() {
 
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardSixteen
-          title="What Local Business Owners Say"
+          title=""
           description="Real feedback from businesses that trust Ben with their online presence."
           testimonials={[
             {
