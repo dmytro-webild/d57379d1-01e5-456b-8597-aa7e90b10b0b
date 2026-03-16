@@ -34,13 +34,13 @@ export default function LandingPage() {
 
       <div id="hero" data-section="hero">
         <HeroOverlay
-          title="Professional Websites for Local Businesses"
-          description="Ben Apostolovski builds clean, custom websites and handles all hosting, updates, and maintenance so you can focus on running your business. No technical headaches. No surprise costs."
+          title="YOUR VISION. INTO REALITY."
+          description=""
           tag="Web Design & Hosting"
           buttons={[
             { text: "Get a Free Demo", href: "#contact" }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/minimalist-composition-office-desk-with-copy-space_23-2148488703.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687437950-wd033vqj.jpg"
           imageAlt="modern clean workspace professional desk setup"
           showBlur={true}
           ariaLabel="Hero section for web design services"
@@ -54,15 +54,15 @@ export default function LandingPage() {
           features={[
             {
               id: "design-launch",              title: "Website Design & Launch",              tags: ["Custom Build", "Professional"],
-              imageSrc: "http://img.b2bpic.net/free-vector/flat-design-brutalism-template_52683-97143.jpg",              imageAlt: "web design mockup responsive layout"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687239203-lqbpzqs8.jpg",              imageAlt: "web design mockup responsive layout"
             },
             {
               id: "hosting-maintenance",              title: "Hosting & Maintenance $99/month",              tags: ["Updates", "Monitoring"],
-              imageSrc: "http://img.b2bpic.net/free-vector/online-data-protection-3-flat-banners_1284-10234.jpg",              imageAlt: "web hosting server cloud technology"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687247690-3cpm78kx.jpg",              imageAlt: "web hosting server cloud technology"
             },
             {
               id: "ongoing-support",              title: "Ongoing Support",              tags: ["Fast Edits", "24/7 Help"],
-              imageSrc: "http://img.b2bpic.net/free-photo/call-center-manager-providing-guidance-intern-close-up_482257-118001.jpg",              imageAlt: "customer support team helping clients"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B2RKEELp8pYxIhF1PBXkAWrr6z/uploaded-1773687255573-iop3r7sn.jpg",              imageAlt: "customer support team helping clients"
             }
           ]}
           animationType="slide-up"
