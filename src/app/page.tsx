@@ -4,11 +4,33 @@ import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
-import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
+import { useEffect, useRef, useState } from 'react';
 
 export default function LandingPage() {
+  const navbarRef = useRef<HTMLDivElement>(null);
+  const [isNavbarVisible, setIsNavbarVisible] = useState(true);
+  const lastScrollYRef = useRef(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+      const isScrollingDown = currentScrollY > lastScrollYRef.current;
+
+      if (isScrollingDown && currentScrollY > 100) {
+        setIsNavbarVisible(false);
+      } else {
+        setIsNavbarVisible(true);
+      }
+
+      lastScrollYRef.current = currentScrollY;
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
     <ThemeProvider
       defaultButtonVariant="shift-hover"
@@ -22,7 +44,18 @@ export default function LandingPage() {
       secondaryButtonStyle="solid"
       headingFontWeight="medium"
     >
-      <div id="nav" data-section="nav">
+      <div
+        id="nav"
+        data-section="nav"
+        ref={navbarRef}
+        style={{
+          position: 'sticky',
+          top: 0,
+          zIndex: 1000,
+          transform: isNavbarVisible ? 'translateY(0)' : 'translateY(-100%)',
+          transition: 'transform 0.3s ease-in-out',
+        }}
+      >
         <NavbarStyleApple
           brandName="APOSTOLOSKI "
           navItems={[
@@ -70,41 +103,6 @@ export default function LandingPage() {
           useInvertedBackground={false}
           carouselMode="buttons"
           ariaLabel="Services section"
-        />
-      </div>
-
-      <div id="testimonials" data-section="testimonials">
-        <TestimonialCardSixteen
-          title=""
-          description="Real feedback from businesses that trust Ben with their online presence."
-          testimonials={[
-            {
-              id: "1",              name: "Sarah Mitchell",              role: "Owner",              company: "Mitchell's Retail",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/successful-businesswoman-ready-challenges_1163-4336.jpg",              imageAlt: "professional woman business owner portrait"
-            },
-            {
-              id: "2",              name: "John Garcia",              role: "Manager",              company: "Garcia's Services",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-successful-young-businessman-with-his-arms-crossed-looking-camera_23-2148176207.jpg",              imageAlt: "male business professional portrait"
-            },
-            {
-              id: "3",              name: "Emma Thompson",              role: "Owner",              company: "Thompson Trades",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/friendly-successful-business-woman-posing-with-arms-crossed_74855-2813.jpg",              imageAlt: "professional woman business portrait"
-            },
-            {
-              id: "4",              name: "Michael Chen",              role: "Director",              company: "Chen's Local Business",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/confident-entrepreneur-satisfied-with-own-success_1163-5474.jpg",              imageAlt: "asian businessman professional portrait"
-            }
-          ]}
-          kpiItems={[
-            { value: "50+", label: "Local Businesses Served" },
-            { value: "99.9%", label: "Uptime Guarantee" },
-            { value: "24/7", label: "Support Available" }
-          ]}
-          animationType="slide-up"
-          textboxLayout="default"
-          useInvertedBackground={true}
-          carouselMode="buttons"
-          ariaLabel="Client testimonials section"
         />
       </div>
 
