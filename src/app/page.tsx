@@ -3,7 +3,6 @@
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import HeroOverlay from '@/components/sections/hero/HeroOverlay';
-import SplitAbout from '@/components/sections/about/SplitAbout';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
@@ -17,7 +16,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="smallMedium"
       sizing="largeSmallSizeLargeTitles"
-      background="aurora"
+      background="none"
       cardStyle="subtle-shadow"
       primaryButtonStyle="primary-glow"
       secondaryButtonStyle="solid"
@@ -27,7 +26,6 @@ export default function LandingPage() {
         <NavbarStyleApple
           brandName="BA"
           navItems={[
-            { name: "About", id: "about" },
             { name: "Services", id: "services" },
             { name: "Contact", id: "contact" }
           ]}
@@ -46,31 +44,6 @@ export default function LandingPage() {
           imageAlt="modern clean workspace professional desk setup"
           showBlur={true}
           ariaLabel="Hero section for web design services"
-        />
-      </div>
-
-      <div id="about" data-section="about">
-        <SplitAbout
-          title="About Ben Apostolovski"
-          description="With years of experience building clean, professional websites for local businesses, Ben combines custom design with practical hosting management. Every project is built to be easy to maintain and grow with your business."
-          bulletPoints={[
-            {
-              title: "Custom AI-Assisted Design",              description: "Modern, clean designs tailored to your brand and audience"
-            },
-            {
-              title: "Full Hosting & Maintenance",              description: "Secure hosting, updates, monitoring, and backups included"
-            },
-            {
-              title: "Ongoing Support",              description: "Fast edits, quick responses, and hands-on help when you need it"
-            }
-          ]}
-          imageSrc="http://img.b2bpic.net/free-photo/thinking-business-ideas_1098-14443.jpg"
-          imageAlt="professional portrait businessman designer"
-          mediaAnimation="slide-up"
-          imagePosition="right"
-          textboxLayout="default"
-          useInvertedBackground={false}
-          ariaLabel="About Ben Apostolovski section"
         />
       </div>
 
@@ -94,7 +67,7 @@ export default function LandingPage() {
           ]}
           animationType="slide-up"
           textboxLayout="default"
-          useInvertedBackground={true}
+          useInvertedBackground={false}
           carouselMode="buttons"
           ariaLabel="Services section"
         />
@@ -129,7 +102,7 @@ export default function LandingPage() {
           ]}
           animationType="slide-up"
           textboxLayout="default"
-          useInvertedBackground={false}
+          useInvertedBackground={true}
           carouselMode="buttons"
           ariaLabel="Client testimonials section"
         />
@@ -149,7 +122,7 @@ export default function LandingPage() {
             name: "message",            placeholder: "Tell us about your business and what you're looking for",            rows: 5,
             required: false
           }}
-          useInvertedBackground={true}
+          useInvertedBackground={false}
           mediaAnimation="slide-up"
           mediaPosition="right"
           imageSrc="http://img.b2bpic.net/free-photo/female-patient-attending-virtual-consultation_482257-127453.jpg"
@@ -172,7 +145,6 @@ export default function LandingPage() {
             },
             {
               title: "Company",              items: [
-                { label: "About", href: "#about" },
                 { label: "Contact", href: "#contact" },
                 { label: "Privacy Policy", href: "#" }
               ]
