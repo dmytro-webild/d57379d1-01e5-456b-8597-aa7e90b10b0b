@@ -68,6 +68,7 @@ export default function LandingPage() {
       <div id="hero" data-section="hero">
         <HeroOverlay
           title="YOUR VISION. INTO REALITY."
+          titleClassName="text-center font-bold text-black"
           description=""
           tag=""
           buttons={[
@@ -77,6 +78,12 @@ export default function LandingPage() {
           imageAlt="modern clean workspace professional desk setup"
           showBlur={true}
           ariaLabel="Hero section for web design services"
+          descriptionClassName="font-bold"
+          className="font-bold"
+          containerClassName="font-bold"
+          textBoxClassName="font-bold"
+          buttonTextClassName="font-bold"
+          buttonClassName="font-bold"
         />
       </div>
 
@@ -103,6 +110,17 @@ export default function LandingPage() {
           useInvertedBackground={false}
           carouselMode="buttons"
           ariaLabel="Services section"
+          className="font-bold"
+          containerClassName="font-bold"
+          textBoxTitleClassName="font-bold"
+          textBoxDescriptionClassName="font-bold"
+          textBoxClassName="font-bold"
+          cardTitleClassName="font-bold"
+          cardClassName="font-bold"
+          buttonTextClassName="font-bold"
+          buttonClassName="font-bold"
+          textBoxButtonTextClassName="font-bold"
+          textBoxButtonClassName="font-bold"
         />
       </div>
 
@@ -127,6 +145,13 @@ export default function LandingPage() {
           imageAlt="business meeting consultation discussion"
           buttonText="Request Free Demo"
           ariaLabel="Contact form section"
+          className="font-bold"
+          containerClassName="font-bold"
+          titleClassName="font-bold"
+          descriptionClassName="font-bold"
+          buttonTextClassName="font-bold"
+          buttonClassName="font-bold"
+          formCardClassName="font-bold"
         />
       </div>
 
@@ -156,6 +181,13 @@ export default function LandingPage() {
             }
           ]}
           copyrightText="© 2026 Ben Apostolovski. Professional websites for local businesses."
+          className="font-bold"
+          containerClassName="font-bold"
+          cardClassName="font-bold"
+          logoTextClassName="font-bold"
+          columnTitleClassName="font-bold"
+          columnItemClassName="font-bold"
+          copyrightTextClassName="font-bold"
         />
       </div>
     </ThemeProvider>
