@@ -6,6 +6,7 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
 import { Mulish } from "next/font/google";
+import { Poppins } from "next/font/google";
 
 
 
@@ -14,8 +15,11 @@ export const metadata: Metadata = {
   description: 'Custom website design, hosting, and maintenance for small local businesses. No technical headaches, transparent pricing, and 24/7 support. Get your free demo today.',
 };
 
-const mulish = Mulish({
-  variable: "--font-mulish",  subsets: ["latin"],
+
+const poppins = Poppins({
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export default function RootLayout({
@@ -26,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${mulish.variable} antialiased`}>
+        <body className={`${poppins.variable} antialiased`}>
           <Tag />
           {children}
           <script
